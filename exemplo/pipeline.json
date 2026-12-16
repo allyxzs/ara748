@@ -1,0 +1,237 @@
+{
+  "capacidade_bytes": 1610612736,
+  "ttl_min": 240,
+  "jobs": [
+    {
+      "nome": "instalar-deps",
+      "entradas": [
+        {
+          "nome": "lockfile",
+          "hash": "lock-v42"
+        },
+        {
+          "nome": "config-ci",
+          "hash": "c0ffee01"
+        }
+      ],
+      "comando": "instalar --congelado",
+      "ambiente": {
+        "SO": "ubuntu-24.04",
+        "runtime": "1.22"
+      },
+      "tamanho_bytes": 503316480,
+      "duracao_seg": 95,
+      "minuto": 0
+    },
+    {
+      "nome": "compilar",
+      "entradas": [
+        {
+          "nome": "lockfile",
+          "hash": "lock-v42"
+        },
+        {
+          "nome": "config-ci",
+          "hash": "c0ffee01"
+        }
+      ],
+      "comando": "compilar --release",
+      "ambiente": {
+        "SO": "ubuntu-24.04",
+        "runtime": "1.22"
+      },
+      "tamanho_bytes": 272629760,
+      "duracao_seg": 140,
+      "minuto": 3
+    },
+    {
+      "nome": "testes",
+      "entradas": [
+        {
+          "nome": "lockfile",
+          "hash": "lock-v42"
+        },
+        {
+          "nome": "config-ci",
+          "hash": "c0ffee01"
+        }
+      ],
+      "comando": "testar --tudo",
+      "ambiente": {
+        "SO": "ubuntu-24.04",
+        "runtime": "1.22"
+      },
+      "tamanho_bytes": 94371840,
+      "duracao_seg": 210,
+      "minuto": 6
+    },
+    {
+      "nome": "instalar-deps",
+      "entradas": [
+        {
+          "nome": "lockfile",
+          "hash": "lock-v42"
+        },
+        {
+          "nome": "config-ci",
+          "hash": "c0ffee01"
+        }
+      ],
+      "comando": "instalar --congelado",
+      "ambiente": {
+        "SO": "ubuntu-24.04",
+        "runtime": "1.22"
+      },
+      "tamanho_bytes": 503316480,
+      "duracao_seg": 95,
+      "minuto": 40
+    },
+    {
+      "nome": "compilar",
+      "entradas": [
+        {
+          "nome": "lockfile",
+          "hash": "lock-v42"
+        },
+        {
+          "nome": "config-ci",
+          "hash": "c0ffee01"
+        }
+      ],
+      "comando": "compilar --release",
+      "ambiente": {
+        "SO": "ubuntu-24.04",
+        "runtime": "1.22"
+      },
+      "tamanho_bytes": 272629760,
+      "duracao_seg": 140,
+      "minuto": 42
+    },
+    {
+      "nome": "testes",
+      "entradas": [
+        {
+          "nome": "lockfile",
+          "hash": "lock-v42"
+        },
+        {
+          "nome": "config-ci",
+          "hash": "c0ffee01"
+        }
+      ],
+      "comando": "testar --tudo",
+      "ambiente": {
+        "SO": "ubuntu-24.04",
+        "runtime": "1.22"
+      },
+      "tamanho_bytes": 94371840,
+      "duracao_seg": 210,
+      "minuto": 45
+    },
+    {
+      "nome": "instalar-deps",
+      "entradas": [
+        {
+          "nome": "lockfile",
+          "hash": "lock-v43"
+        },
+        {
+          "nome": "config-ci",
+          "hash": "c0ffee01"
+        }
+      ],
+      "comando": "instalar --congelado",
+      "ambiente": {
+        "SO": "ubuntu-24.04",
+        "runtime": "1.22"
+      },
+      "tamanho_bytes": 519045120,
+      "duracao_seg": 98,
+      "minuto": 150
+    },
+    {
+      "nome": "compilar",
+      "entradas": [
+        {
+          "nome": "lockfile",
+          "hash": "lock-v42"
+        },
+        {
+          "nome": "config-ci",
+          "hash": "c0ffee01"
+        }
+      ],
+      "comando": "compilar --release",
+      "ambiente": {
+        "SO": "ubuntu-24.04",
+        "runtime": "1.22"
+      },
+      "tamanho_bytes": 272629760,
+      "duracao_seg": 140,
+      "minuto": 153
+    },
+    {
+      "nome": "imagem-docker",
+      "entradas": [
+        {
+          "nome": "lockfile",
+          "hash": "lock-v43"
+        },
+        {
+          "nome": "config-ci",
+          "hash": "c0ffee01"
+        }
+      ],
+      "comando": "docker build .",
+      "ambiente": {
+        "SO": "ubuntu-24.04",
+        "runtime": "1.22"
+      },
+      "tamanho_bytes": 943718400,
+      "duracao_seg": 180,
+      "minuto": 165
+    },
+    {
+      "nome": "testes",
+      "entradas": [
+        {
+          "nome": "lockfile",
+          "hash": "lock-v42"
+        },
+        {
+          "nome": "config-ci",
+          "hash": "c0ffee01"
+        }
+      ],
+      "comando": "testar --tudo",
+      "ambiente": {
+        "SO": "ubuntu-24.04",
+        "runtime": "1.22"
+      },
+      "tamanho_bytes": 94371840,
+      "duracao_seg": 210,
+      "minuto": 170
+    },
+    {
+      "nome": "instalar-deps",
+      "entradas": [
+        {
+          "nome": "lockfile",
+          "hash": "lock-v42"
+        },
+        {
+          "nome": "config-ci",
+          "hash": "c0ffee01"
+        }
+      ],
+      "comando": "instalar --congelado",
+      "ambiente": {
+        "SO": "ubuntu-24.04",
+        "runtime": "1.22"
+      },
+      "tamanho_bytes": 503316480,
+      "duracao_seg": 95,
+      "minuto": 400
+    }
+  ]
+}
